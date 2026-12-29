@@ -1,51 +1,149 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-MX">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Ulises González, editor de video</title>
-<meta name="description" content="Demostración de edición de 40 segundos y CV.">
+<meta name="description" content="Clips de tus directos para TikTok, Reels y Shorts. Mira la demostración de 40 segundos y el CV.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#0a0a0a">
-<meta property="og:type" content="video.other">
+<meta name="theme-color" content="#ffdf33">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
 <meta property="og:title" content="Ulises González, editor de video">
-<meta property="og:description" content="Demostración de edición de 40 segundos y CV.">
-<meta property="og:url" content="https://danny09q.github.io/demo-edicion/">
-<meta property="og:image" content="https://danny09q.github.io/demo-edicion/vista.jpg">
+<meta property="og:description" content="Clips de tus directos para TikTok, Reels y Shorts. Mira la demostración de 40 segundos y el CV.">
+<meta property="og:url" content="https://danny09q.github.io/ulises-gonzalez/">
+<meta property="og:image" content="https://danny09q.github.io/ulises-gonzalez/img/vista.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:video" content="https://danny09q.github.io/demo-edicion/demo-edicion.mp4">
-<meta property="og:video:type" content="video/mp4">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:,">
-<style>
-*{box-sizing:border-box}
-body{margin:0;background:#0a0a0a;color:#f4f4f4;font:17px/1.5 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
-main{max-width:1240px;margin:0 auto;padding:32px 20px 48px}
-h1{margin:0;font-size:clamp(28px,5vw,42px);line-height:1.15}
-header p{margin:6px 0 0;color:#bdbdbd}
-.partes{display:grid;gap:40px;margin-top:28px}
-video{display:block;width:100%;max-width:420px;margin:0 auto;aspect-ratio:9/16;background:#000;border-radius:10px}
-.cv img{display:block;width:100%;height:auto;border-radius:10px}
-.boton{display:inline-block;margin:0 0 16px;padding:12px 20px;border-radius:8px;background:#ffe03a;color:#111;font-weight:600;text-decoration:none}
-.boton:hover{background:#fff07a}
-a:focus-visible{outline:3px solid #fff;outline-offset:3px}
-@media(min-width:900px){.partes{grid-template-columns:400px 1fr;align-items:start}video{margin:0}}
-</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23141414'/%3E%3Cpath d='M12 9l12 7-12 7z' fill='%23ffdf33'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="font.css">
+<link rel="stylesheet" href="estilo.css">
+<script src="pagina.js" defer></script>
 </head>
 <body>
-<main>
-<header>
-<h1>Ulises González</h1>
-<p>Editor de video y desarrollador de software</p>
+<a class="salto" href="#contenido">Ir al contenido</a>
+
+<header class="portada" id="inicio">
+  <div class="barra">
+    <a class="marca" href="#inicio">Ulises González</a>
+    <nav aria-label="Secciones">
+      <a href="#edicion">Edición</a>
+      <a href="#experiencia">Experiencia</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </div>
+  <div class="oferta">
+    <h1>Tus directos, en clips verticales</h1>
+    <p>Soy Ulises González, editor de video. Hago clips para TikTok, Reels y Shorts, con subtítulos animados, efectos y animación 3D.</p>
+    <div class="acciones">
+      <a class="boton" href="https://wa.me/527122792745">Escríbeme por WhatsApp</a>
+      <a class="boton claro" href="CV_Ulises_Gonzalez.pdf">Abrir CV en PDF</a>
+    </div>
+  </div>
+  <div class="pantalla">
+    <video id="demo" src="demo-edicion.mp4" poster="img/portada.jpg" controls playsinline preload="metadata" aria-label="Demostración de edición de 40 segundos, con sonido"></video>
+    <button type="button" id="ver" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg><span>Ver la demostración</span></button>
+  </div>
 </header>
-<div class="partes">
-<video src="demo-edicion.mp4" poster="portada.jpg" controls playsinline preload="metadata" aria-label="Demostración de edición de Ulises González, 40 segundos"></video>
-<section class="cv" aria-label="Currículum">
-<a class="boton" href="CV_Ulises_Gonzalez.pdf">Abrir CV en PDF</a>
-<a href="CV_Ulises_Gonzalez.pdf"><img src="cv.jpg" width="1469" height="1901" alt="Currículum de Ulises González Bernabé, editor de video y desarrollador de software"></a>
+
+<main id="contenido">
+
+<section class="proceso" id="edicion" aria-labelledby="t-edicion">
+  <div class="pasos">
+    <h2 id="t-edicion">Toca un paso y mira cómo queda</h2>
+    <ol id="pasos">
+      <li><button type="button" data-de="6" data-a="8.4" data-foto="seguir" aria-pressed="true"><strong>Sigo a la persona</strong><span>El video horizontal pasa a vertical sin perderla de vista.</span></button></li>
+      <li><button type="button" data-de="8.7" data-a="10.3" data-foto="color" aria-pressed="false"><strong>Corrijo el color</strong><span>Comparas el original y el corregido en la misma toma.</span></button></li>
+      <li><button type="button" data-de="10.4" data-a="12.8" data-foto="cortar" aria-pressed="false"><strong>Quito lo que aburre</strong><span>En este ejemplo, 9.9 segundos quedan en 4.4.</span></button></li>
+      <li><button type="button" data-de="13" data-a="15.3" data-foto="frenar" aria-pressed="false"><strong>Freno en el truco</strong><span>Cámara lenta justo en el momento que importa.</span></button></li>
+      <li><button type="button" data-de="15.5" data-a="18.3" data-foto="texto" aria-pressed="false"><strong>Pongo texto detrás</strong><span>Recorto a la persona para que tape las letras.</span></button></li>
+      <li><button type="button" data-de="18.5" data-a="20.9" data-foto="subtitulos" aria-pressed="false"><strong>Subtítulos y efectos</strong><span>Palabra por palabra, al ritmo de la voz.</span></button></li>
+      <li><button type="button" data-de="25" data-a="34.4" data-foto="resultado" aria-pressed="false"><strong>El resultado</strong><span>Todo junto, con cortes al ritmo de la música.</span></button></li>
+    </ol>
+    <p class="nota">Demostración hecha con clips de banco.</p>
+  </div>
+  <div class="visor">
+    <video id="paso" poster="img/seguir.jpg" muted playsinline preload="none" aria-label="Fragmento del paso elegido, sin sonido"></video>
+    <button type="button" id="pausa" aria-label="Reproducir el paso"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="p-play" d="M7 4.5v15l12.5-7.5z"/><path class="p-pausa" d="M6.5 5h4v14h-4zM13.5 5h4v14h-4z"/></svg></button>
+  </div>
 </section>
-</div>
+
+<section class="cambio" aria-labelledby="t-cambio">
+  <h2 id="t-cambio">Mándame el video como sale de la cámara</h2>
+  <div class="par">
+    <figure class="antes"><img src="img/crudo.jpg" width="1080" height="608" loading="lazy" alt="Toma horizontal de un patinador, sin corregir"><figcaption>Crudo, en horizontal</figcaption></figure>
+    <figure class="despues"><img src="img/final.jpg" width="720" height="1280" loading="lazy" alt="La misma pista en vertical, con el patinador llenando el cuadro y el color corregido"><figcaption>Editado, en vertical</figcaption></figure>
+  </div>
+</section>
+
+<section class="canal" aria-labelledby="t-canal">
+  <h2 id="t-canal">Lo que puedo hacer para tu canal</h2>
+  <ul>
+    <li>Clips de los mejores momentos del directo</li>
+    <li>Una versión larga para YouTube y cortas para redes</li>
+    <li>Intros, cierres, alertas y gráficos animados</li>
+    <li>Minijuegos y dinámicas para tu comunidad</li>
+  </ul>
+</section>
+
+<section class="experiencia" id="experiencia" aria-labelledby="t-exp">
+  <h2 id="t-exp">Experiencia</h2>
+  <div class="puestos">
+    <article>
+      <h3>Editor de video y desarrollador independiente</h3>
+      <p class="fecha">2026 – Actualidad</p>
+      <p>Videos, apps y páginas para comercios, restaurantes y un gimnasio.</p>
+      <ul>
+        <li>Más de 20 promocionales y propuestas verticales de unos 30 a 60 segundos.</li>
+        <li>Más de 30 videos tutoriales, explicados paso a paso.</li>
+        <li>Un video de presentación de 4:36 en 1080p, con guion, voz y música original.</li>
+      </ul>
+    </article>
+    <article>
+      <h3>Residente en software y visión por computadora</h3>
+      <p class="fecha">Sep 2026 – Ene 2027</p>
+      <p>Centro Genético Porcino La Concepción: aplicación en Python que analiza video de laboratorio.</p>
+    </article>
+  </div>
+</section>
+
+<section class="sistemas" aria-labelledby="t-sis">
+  <div class="intro">
+    <h2 id="t-sis">También programo</h2>
+    <p>Sistemas de escritorio, web y Android para negocios reales.</p>
+  </div>
+  <dl>
+    <div><dt>MAZAL</dt><dd>Punto de venta y ERP: ventas, inventario, compras, nómina y finanzas.</dd></div>
+    <div><dt>Control de acceso, CECyTEM Jiquipilco</dt><dd>Entradas y salidas para un plantel de unos 700 alumnos.</dd></div>
+    <div><dt>Metal Muscle</dt><dd>Gimnasio: socios, membresías, pagos, asistencia y avisos por Telegram.</dd></div>
+    <div><dt>Samtex</dt><dd>Playeras y estampado: inventario por modelo, color y talla.</dd></div>
+    <div><dt>Lecfit</dt><dd>App donde el entrenador asigna rutinas y revisa el avance.</dd></div>
+    <div><dt>Páginas con animación 3D</dt><dd>Diseñador de uñas para Studio Yudi Valdez, ramos para florerías y autos.</dd></div>
+  </dl>
+</section>
+
+<section class="formacion" aria-labelledby="t-for">
+  <h2 id="t-for">Herramientas y estudios</h2>
+  <div class="columnas">
+    <div><h3>Video y animación</h3><p>Remotion, FFmpeg, Three.js y GSAP.</p><p>Aprendiendo: CapCut, DaVinci Resolve, Premiere Pro, After Effects y Photoshop.</p></div>
+    <div><h3>Programación</h3><p>TypeScript, JavaScript, Python, React, Node.js, Electron y Android. SQLite, PostgreSQL y Supabase.</p></div>
+    <div><h3>Estudios e idiomas</h3><p>Ingeniería en Sistemas Computacionales, Universidad Mexiquense del Bicentenario, Jiquipilco. 2022 – Actualidad.</p><p>Español nativo. Inglés básico, lectura técnica.</p></div>
+  </div>
+</section>
 </main>
+
+<footer class="contacto" id="contacto">
+  <img src="img/ulises.jpg" width="256" height="346" loading="lazy" alt="Ulises González">
+  <div>
+    <h2>Quiero ser parte de tu equipo</h2>
+    <p>Como editor o en lo que te funcione. Estoy en Jiquipilco, Estado de México.</p>
+    <div class="acciones">
+      <a class="boton" href="https://wa.me/527122792745">Escríbeme por WhatsApp</a>
+      <a class="boton claro" href="CV_Ulises_Gonzalez.pdf">Abrir CV en PDF</a>
+    </div>
+    <p class="datos"><a href="tel:+527122792745">712 279 2745</a><a href="mailto:bernabescorulises@gmail.com">bernabescorulises@gmail.com</a></p>
+  </div>
+</footer>
 </body>
 </html>
